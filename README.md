@@ -53,9 +53,10 @@ kitabah-skill/
 │           ├── starter-glossary-pba-bsa.json      # 145 istilah bawaan PBA/BSA/Metodologi
 │           └── thesis-chapter-template.md         # Template struktur bab skripsi/tesis Arab
 ├── dist/
-│   ├── PORTABLE-PROMPT.md                         # Prompt all-in-one (<=8.000 kar) untuk ChatGPT/Gemini/Claude
-│   ├── kitabah-tarjamah.zip                       # Paket Skill siap upload ke Claude Skills / GitHub Releases
-│   └── chatbot-knowledge-pack.zip                 # Paket berkas datar untuk Custom GPT / Gemini Gem / Claude Project
+│   ├── kitabah-tarjamah-gemini.zip                # Paket Skill 100% Markdown murni khusus Google Gemini (Keterampilan -> Upload)
+│   ├── kitabah-tarjamah.zip                       # Paket Skill lengkap (+ skrip Python) untuk Claude Skills / GitHub Releases
+│   ├── chatbot-knowledge-pack.zip                 # Paket berkas datar untuk Custom GPT / Gemini Gem / Claude Project
+│   └── PORTABLE-PROMPT.md                         # Prompt all-in-one (<=8.000 kar) untuk ChatGPT/Gemini/Claude
 ├── examples/
 │   ├── sample-id-pba.md                           # Contoh sumber teks skripsi PBA Indonesia
 │   └── sample-ar-bad-vs-good.md                   # Perbandingan terjemahan AI mentah vs kitabah-tarjamah
@@ -82,10 +83,11 @@ Pengguna awam (mahasiswa, dosen, atau peneliti) **tidak perlu mengerti terminal 
 - **Via Claude Skills (paling praktis):** unggah langsung [`dist/kitabah-tarjamah.zip`](dist/kitabah-tarjamah.zip) melalui **Settings → Capabilities → Skills**.
 - **Via Claude Projects:** tempel [`dist/PORTABLE-PROMPT.md`](dist/PORTABLE-PROMPT.md) ke **Project Instructions**, lalu unggah isi [`dist/chatbot-knowledge-pack.zip`](dist/chatbot-knowledge-pack.zip) ke **Project Knowledge**.
 
-### 3. Gemini (Gems)
-1. Buka **Gemini → Gem Manager → New Gem**.
-2. Tempel seluruh isi [`dist/PORTABLE-PROMPT.md`](dist/PORTABLE-PROMPT.md) ke kolom **Instructions**.
-3. Unggah berkas referensi `01–08` dari [`dist/chatbot-knowledge-pack.zip`](dist/chatbot-knowledge-pack.zip) ke bagian **Knowledge**.
+### 3. Google Gemini (Keterampilan / Skills — Paling Praktis!)
+- **Via menu `Keterampilan` (*Skills*):**
+  1. Buka **Gemini → Jelajahi / Keterampilan → Buat → Upload**.
+  2. Unggah langsung **[`dist/kitabah-tarjamah-gemini.zip`](dist/kitabah-tarjamah-gemini.zip)** *(paket khusus 100% Markdown murni tanpa skrip `.py`, agar langsung berjalan penuh tanpa diblokir sandbox keamanan Gemini)*.
+- **Via Gems (opsional):** buat **New Gem**, tempel [`dist/PORTABLE-PROMPT.md`](dist/PORTABLE-PROMPT.md) di *Instructions*, dan unggah berkas `01–08` dari [`dist/chatbot-knowledge-pack.zip`](dist/chatbot-knowledge-pack.zip) di *Knowledge*.
 
 ### 4. Chat Gratis Biasa (Tanpa Setup / Tanpa Akun Berbayar)
 Buka chat baru di ChatGPT / Claude / Gemini gratis, **salin-tempel isi [`dist/PORTABLE-PROMPT.md`](dist/PORTABLE-PROMPT.md)** di pesan pertama, lalu kirim paragraf skripsi/tesis yang ingin diterjemahkan atau disunting.
