@@ -6,6 +6,20 @@ Dirancang khusus dengan kekuatan terminologi di bidang **Bahasa Arab (BSA / Ling
 
 ---
 
+## Unduh Langsung (Direct Download)
+
+Klik tautan di bawah untuk **langsung mengunduh** file `.zip` tanpa membuka halaman pratinjau GitHub:
+
+| Paket | Platform Tujuan | Unduh Langsung |
+| :--- | :--- | :--- |
+| **`kitabah-tarjamah-gemini.zip`** | **Google Gemini** (`Keterampilan` / *Skills* → Upload, 100% Markdown murni) | [⬇️ Unduh (.zip)](https://github.com/ibnualwan22/kitabah-skill/raw/main/dist/kitabah-tarjamah-gemini.zip) |
+| **`kitabah-tarjamah.zip`** | **Claude Skills** (paket lengkap + skrip Python & aset) | [⬇️ Unduh (.zip)](https://github.com/ibnualwan22/kitabah-skill/raw/main/dist/kitabah-tarjamah.zip) |
+| **`chatbot-knowledge-pack.zip`** | **ChatGPT Custom GPT / Projects**, **Claude Projects**, & **Gemini Gems** | [⬇️ Unduh (.zip)](https://github.com/ibnualwan22/kitabah-skill/raw/main/dist/chatbot-knowledge-pack.zip) |
+
+*(Untuk chat gratis tanpa unggah `.zip`, cukup salin isi [`dist/PORTABLE-PROMPT.md`](dist/PORTABLE-PROMPT.md).)*
+
+---
+
 ## Fitur Utama (v2.0)
 
 1. **4 Mode Kerja Fleksibel**:
@@ -76,23 +90,23 @@ Pengguna awam (mahasiswa, dosen, atau peneliti) **tidak perlu mengerti terminal 
 ### 1. ChatGPT (Custom GPT — Bisa Dibagikan Lewat 1 Link Publik)
 1. Buka **ChatGPT → Explore GPTs → Create** (atau gunakan fitur **Projects**).
 2. Salin seluruh isi [`dist/PORTABLE-PROMPT.md`](dist/PORTABLE-PROMPT.md) ke kolom **Instructions** *(sudah dirancang di bawah batas 8.000 karakter Custom GPT)*.
-3. Ekstrak [`dist/chatbot-knowledge-pack.zip`](dist/chatbot-knowledge-pack.zip) lalu unggah berkas `01–08` (referensi & glosarium) serta `audit_arabic.py` & `docx_rtl_builder.py` ke bagian **Knowledge**.
+3. Unduh & ekstrak [`dist/chatbot-knowledge-pack.zip`](https://github.com/ibnualwan22/kitabah-skill/raw/main/dist/chatbot-knowledge-pack.zip) lalu unggah berkas `01–08` (referensi & glosarium) serta `audit_arabic.py` & `docx_rtl_builder.py` ke bagian **Knowledge**.
 4. Aktifkan **Code Interpreter & Data Analysis** agar ChatGPT juga dapat menjalankan audit otomatis dan membuat file Word (`.docx`) RTL siap unduh.
 
 ### 2. Claude (Web / Desktop)
-- **Via Claude Skills (paling praktis):** unggah langsung [`dist/kitabah-tarjamah.zip`](dist/kitabah-tarjamah.zip) melalui **Settings → Capabilities → Skills**.
-- **Via Claude Projects:** tempel [`dist/PORTABLE-PROMPT.md`](dist/PORTABLE-PROMPT.md) ke **Project Instructions**, lalu unggah isi [`dist/chatbot-knowledge-pack.zip`](dist/chatbot-knowledge-pack.zip) ke **Project Knowledge**.
+- **Via Claude Skills (paling praktis):** unduh & unggah langsung [`dist/kitabah-tarjamah.zip`](https://github.com/ibnualwan22/kitabah-skill/raw/main/dist/kitabah-tarjamah.zip) melalui **Settings → Capabilities → Skills**.
+- **Via Claude Projects:** tempel [`dist/PORTABLE-PROMPT.md`](dist/PORTABLE-PROMPT.md) ke **Project Instructions**, lalu unduh & unggah isi [`dist/chatbot-knowledge-pack.zip`](https://github.com/ibnualwan22/kitabah-skill/raw/main/dist/chatbot-knowledge-pack.zip) ke **Project Knowledge**.
 
 ### 3. Google Gemini (Keterampilan / Skills — Paling Praktis!)
 - **Via menu `Keterampilan` (*Skills*):**
   1. Buka **Gemini → Jelajahi / Keterampilan → Buat → Upload**.
-  2. Unggah langsung **[`dist/kitabah-tarjamah-gemini.zip`](dist/kitabah-tarjamah-gemini.zip)** *(paket khusus 100% Markdown murni tanpa skrip `.py`, agar langsung berjalan penuh tanpa diblokir sandbox keamanan Gemini)*.
-- **Via Gems (opsional):** buat **New Gem**, tempel [`dist/PORTABLE-PROMPT.md`](dist/PORTABLE-PROMPT.md) di *Instructions*, dan unggah berkas `01–08` dari [`dist/chatbot-knowledge-pack.zip`](dist/chatbot-knowledge-pack.zip) di *Knowledge*.
+  2. Unduh & unggah langsung **[`dist/kitabah-tarjamah-gemini.zip`](https://github.com/ibnualwan22/kitabah-skill/raw/main/dist/kitabah-tarjamah-gemini.zip)** *(paket khusus 100% Markdown murni tanpa skrip `.py`, agar langsung berjalan penuh tanpa diblokir sandbox keamanan Gemini)*.
+- **Via Gems (opsional):** buat **New Gem**, tempel [`dist/PORTABLE-PROMPT.md`](dist/PORTABLE-PROMPT.md) di *Instructions*, dan unggah berkas `01–08` dari [`dist/chatbot-knowledge-pack.zip`](https://github.com/ibnualwan22/kitabah-skill/raw/main/dist/chatbot-knowledge-pack.zip) di *Knowledge*.
 
 ### 4. Chat Gratis Biasa (Tanpa Setup / Tanpa Akun Berbayar)
 Buka chat baru di ChatGPT / Claude / Gemini gratis, **salin-tempel isi [`dist/PORTABLE-PROMPT.md`](dist/PORTABLE-PROMPT.md)** di pesan pertama, lalu kirim paragraf skripsi/tesis yang ingin diterjemahkan atau disunting.
 
-*(Jika Anda memodifikasi isi skill di masa depan, jalankan `python3 scripts/package_dist.py` untuk memperbarui kedua file `.zip` di `dist/` secara otomatis.)*
+*(Jika Anda memodifikasi isi skill di masa depan, jalankan `python3 scripts/package_dist.py` untuk memperbarui ketiga file `.zip` di `dist/` secara otomatis.)*
 
 ---
 
