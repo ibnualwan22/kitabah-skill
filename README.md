@@ -163,5 +163,3 @@ Skill ini memadukan dan mengkustomisasi praktik terbaik dari ekosistem *Agent Sk
 - `gencharitaci/humanize-skills` & `blader/humanizer` — kerangka *Two-Pass Humanization* dan katalog anti-klise AI.
 - `Wooinxlkz/Arabic-formal-writer` — disiplin ortografi, hamzah, dan konsistensi angka.
 - `muhmoosa/claude-arabic-docs` — arsitektur *hardening* 6 lapisan OOXML RTL untuk Microsoft Word.
-#   k i t a b a h - s k i l l  
- 
